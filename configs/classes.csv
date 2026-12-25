@@ -1,0 +1,13 @@
+raw,name,train,R,G,B,ignore
+0,Sky,0,128,128,128,False
+1,Building,1,128,0,0,False
+2,Pole,2,192,192,128,False
+3,Road,3,128,64,128,False
+4,Pavement,4,60,40,222,False
+5,Tree,5,128,128,0,False
+6,SignSymbol,6,192,128,128,False
+7,Fence,7,64,64,128,False
+8,Car,8,64,0,128,False
+9,Pedestrian,9,64,64,0,False
+10,Bicyclist,10,0,128,192,False
+11,Unlabelled,255,0,0,0,True
